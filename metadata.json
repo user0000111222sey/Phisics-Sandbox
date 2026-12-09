@@ -1,0 +1,6 @@
+{
+  "name": "godstoy",
+  "description": "A structural falling-sand and physics sandbox where rigid structures obey real load-bearing stability, heat, chemistry, and demolition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
